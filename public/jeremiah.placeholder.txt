@@ -1,0 +1,11 @@
+Drop Jeremiah's portrait here, named exactly:
+
+  jeremiah.jpg
+
+(or .png — but update the <img src> in app/page.tsx to match)
+
+The one-pager hero references /jeremiah.jpg. If the file is missing,
+the page falls back to a "J" placeholder so the layout doesn't break.
+
+Recommended dimensions: 800x1000 (4:5 aspect), or any 4:5 ratio.
+The portrait you sent will work as-is.
